@@ -21,6 +21,8 @@ I carried out most of the hands-on lab work for this ISMAGI *Projet de Fin d’A
 
 Snort runs in **passive IDS mode**. The lab does not demonstrate automatic blocking, an inline IPS, a SIEM integration, or measured detection accuracy.
 
+A later 5th-year project, [iot-mqtt-detection-lab](https://github.com/SimoLaasri/iot-mqtt-detection-lab), extends this passive-sensor setup with `iptables TEE` packet mirroring, Suricata 7 MQTT signatures, Python window anomaly scoring, Prometheus/Loki/Grafana dashboards, and MQTTS (TLS 1.3) hardening.
+
 ## Architecture
 
 ```mermaid
